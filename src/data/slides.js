@@ -109,9 +109,9 @@ export const slides = [
     title: 'Target Audience',
     items: [
       { title: 'Businesses', text: 'Companies monitoring user engagement and website performance.', icon: 'building' },
-      { title: 'Marketing Teams', text: 'Teams analyzing campaigns and visitor interactions.', icon: 'megaphone' },
-      { title: 'Developers', text: 'Frontend developers integrating analytics systems into applications.', icon: 'code' },
-      { title: 'Product Teams', text: 'Teams requiring live behavioral insights for decision-making.', icon: 'layers' },
+      { title: 'Banking Sector', text: 'Teams analyzing campaigns and visitor interactions.', icon: 'megaphone' },
+      // { title: 'Developers', text: 'Frontend developers integrating analytics systems into applications.', icon: 'code' },
+      // { title: 'Product Teams', text: 'Teams requiring live behavioral insights for decision-making.', icon: 'layers' },
       { title: 'Startups', text: 'Organizations needing cost-effective analytics platforms.', icon: 'rocket' },
     ],
   },
@@ -154,11 +154,11 @@ export const slides = [
         items: ['Firebase Firestore', 'Firebase Authentication', 'Firebase Hosting'],
         color: 'cyan',
       },
-      {
-        title: 'Third-Party Services',
-        items: ['EmailJS', 'Cloudinary'],
-        color: 'amber',
-      },
+      // {
+      //   title: 'Third-Party Services',
+      //   items: ['EmailJS', 'Cloudinary'],
+      //   color: 'amber',
+      // },
       {
         title: 'Dashboard & Utilities',
         items: ['Recharts', 'Chart.js', 'jsPDF', 'SheetJS', 'React Router'],
